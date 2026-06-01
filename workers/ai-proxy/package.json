@@ -10,7 +10,7 @@
     "test:coverage": "vitest --coverage --silent='passed-only'"
   },
   "devDependencies": {
-    "vitest": "^3.2.1",
+    "vitest": "^4.1.8",
     "wrangler": "^4.18.0"
   }
 }
